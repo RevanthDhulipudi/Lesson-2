@@ -1,0 +1,6 @@
+username = input("What is your Name?")
+age = input("What is your Age?")
+place = input("Which city or village do you live in?")
+print("Nice to meet you",username)
+print("So you are",age,"!")
+print("You live in",place)
